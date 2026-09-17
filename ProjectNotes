@@ -1,0 +1,14 @@
+Design choices made and trade-offs
+Chose 
+Trade-off: 
+
+
+Problems I ran into, and how to troubleshoot them?
+Ran into an issue with DevOps variables not resolving to the intended values.
+
+What did I learn from the project?
+How to orchestrate a pipeline that rebuilds an environment end-to-end.
+
+What would I change if this were supporting real production traffic?
+A more intensive review process of the environment state to determine which DR solution would best apply. 
+
