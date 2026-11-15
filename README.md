@@ -2,8 +2,9 @@
 
 Enterprise-style disaster recovery automation for the Mavencrest Azure container environment using Azure DevOps, Terraform, Azure CLI, and automated recovery decision options.
 
-This project demonstrates how infrastructure recovery can be orchestrated safely after partial outages, complete infrastructure loss, or Terraform state-related failures. Rather than immediately running Terraform to recreate resources, the  pipeline first determines the current state of the environment and selects the safest recovery path.
+This infrastructure recovery architecture can be kicked off safely after partial outages, complete infrastructure loss, or Terraform state-related failures. Rather than immediately running Terraform to recreate resources, the  pipeline first checks the current state of the environment and selects the safest recovery path.
 
+```
 Preflight 
      ↓
 Recovery Decision 
@@ -11,10 +12,11 @@ Recovery Decision
 Recovery Process 
      ↓ 
 Validation
+```
 
 ## Recovery Modes
 auto — Detect the current failure condition and choose a recovery strategy (healthy,
-partial-recovery, full-rebuild, or state-recovery-required)
+partial-recovery, full-rebuild, or state-recovery-required) based on the detected environment status.
 full-rebuild — Rebuild the production infrastructure
 validate-only — Run recovery checks without making changes
 This repository handles a full recovery using two repositories as its source of truth:
