@@ -105,3 +105,8 @@ Post-recovery validation
   cloud-based disaster recovery automated backup policies, 
   cross-region replication,
   rapid failover to improve business continuity while minimizing downtime.
+
+### Scope Limitations
+The current implementation focuses on infrastructure and application recovery, rather than comprehensive data recovery or business continuity.
+
+Future expansion includes automated backups, database recovery, multi-AZ replication, resource-level outage detection, automated failover, and defined Recovery Time Objectives (RTO) and Recovery Point Objectives (RPO).
