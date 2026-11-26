@@ -2,6 +2,9 @@
 
 Enterprise-style disaster recovery automation for the Mavencrest Azure container environment using Azure DevOps, Terraform, Azure CLI, and automated recovery decision options.
 
+## Project Scope
+Mavencrest Disaster Recovery provides an automated infrastructure recovery framework for the Azure production environment using Azure DevOps, Terraform, and Azure CLI.
+
 This infrastructure recovery architecture can be kicked off safely after partial outages, complete infrastructure loss, or Terraform state-related failures. Rather than immediately running Terraform to recreate resources, the  pipeline first checks the current state of the environment and selects the safest recovery path.
 
 ```
