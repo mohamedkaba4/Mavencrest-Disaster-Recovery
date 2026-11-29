@@ -23,7 +23,7 @@ resources:
 
   - repository: app
     type: github
-    name: mohamedkaba4/E-commerce
+    name: mohamedkaba4/mavencrest-application
     endpoint: mohamedkaba4
 
 
